@@ -1,0 +1,12 @@
+{
+    "ServerApp": {
+        "jpserver_extensions": {
+            "jupyter_lsp": false,
+            "jupyter_server_terminals": false,
+            "jupyterlab": false,
+            "nbclassic": false,
+            "notebook": true,
+            "notebook_shim": false
+        }
+    }
+}

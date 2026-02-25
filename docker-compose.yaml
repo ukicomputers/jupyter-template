@@ -1,0 +1,12 @@
+services:
+  jupyter:
+    build:
+      context: .
+    restart: unless-stopped
+    ports:
+      - "80:8888"
+    volumes:
+      - ./workspace:/workspace:ro
+      - ./jupyter_notebook_config.py:/home/jovyan/.jupyter/jupyter_notebook_config.py:ro
+      - ./jupyter_server_config.json:/home/jovyan/.jupyter/jupyter_server_config.json:ro
+    command: jupyter notebook
